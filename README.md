@@ -1,6 +1,6 @@
 # Dmitrii Rodionov — Mobile Engineering Portfolio
 
-Public portfolio for Staff Mobile Engineer positioning across Android, Flutter, mobile architecture, Design Systems, Backend-Driven UI, fintech, EV charging, and media platforms.
+Public portfolio for Senior Mobile Engineer positioning (Flutter & Android): apps shipped end to end with AI agents, fintech, payments, messaging, Design Systems, Backend-Driven UI, EV charging, and media platforms.
 
 Published at: https://daocacao.github.io/
 
